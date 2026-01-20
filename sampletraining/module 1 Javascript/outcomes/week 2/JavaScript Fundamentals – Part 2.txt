@@ -1,0 +1,32 @@
+JavaScript Fundamentals – Part 2
+21 lectures • 4hr 19min
+
+PART A
+1. Section Intro - 00:36
+2. Activating Strict Mode - 10:27
+3. Functions - 19:08
+4. Function Declarations vs. Expressions - 10:39
+5. Arrow Functions - 09:52
+6. Functions Calling Other Functions - 10:07
+7. Reviewing Functions - 15:37
+8. CHALLENGE #1 - 1 question
+9. CHALLENGE #1: Video Solution - 14:10
+10. Introduction to Arrays - 21:34
+11. Basic Array Operations (Methods) - 12:52
+12. CHALLENGE #2 - 1 question
+13. CHALLENGE #2: Video Solution - 06:54
+
+PART B
+14. Introduction to Objects - 06:08
+15. Dot vs. Bracket Notation - 19:21
+16. Object Methods - 23:04
+17. CHALLENGE #3 - 1 question
+18. CHALLENGE #3: Video Solution - 09:50
+19. Iteration: The for Loop - 11:11
+20. Looping Arrays, Breaking and Continuing - 22:02
+21. Looping Backwards and Loops in Loops - 11:53
+22. The while Loop - 11:52
+23. CHALLENGE #4 - 1 question
+24. CHALLENGE #4: Video Solution - 11:24
+25. Section Summary PDF - 00:11
+26. Test Your Fundamental Knowledge 2! Ready to Move On? - 12 questions

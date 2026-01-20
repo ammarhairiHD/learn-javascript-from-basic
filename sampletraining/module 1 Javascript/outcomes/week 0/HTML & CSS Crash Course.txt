@@ -1,0 +1,11 @@
+[OPTIONAL] HTML & CSS Crash Course
+5 lectures • 56min
+
+PART A
+1. Section Intro - 00:40
+2. Basic HTML Structure and Elements - 09:32
+3. Attributes, Classes and IDs - 13:09
+ 
+PART B
+4. Basic Styling with CSS - 12:00
+5. Introduction to the CSS Box Model - 20:57

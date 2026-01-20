@@ -1,0 +1,30 @@
+Asynchronous JavaScript: Promises, Async/Await, and AJAX
+24 lectures • 5hr 2min
+
+PART A
+1. Section Intro - 00:55
+2. Section Roadmap - 00:22
+3. Asynchronous JavaScript, AJAX and APIs - 17:57
+4. IMPORTANT: API URL Change - 00:14
+5. Our First AJAX Call: XMLHttpRequest - 20:23
+6. [OPTIONAL] How the Web Works: Requests and Responses - 13:38
+7. Welcome to Callback Hell - 13:52
+8. Promises and the Fetch API - 09:25
+9. Consuming Promises - 09:24
+10. Chaining Promises - 09:13
+11. Handling Rejected Promises - 16:01
+12. Throwing Errors Manually - 15:23
+13. CHALLENGE #1 - 16:53
+
+PART B
+14. Asynchronous Behind the Scenes: The Event Loop - 17:53
+15. The Event Loop in Practice - 09:15
+16. Building a Simple Promise - 19:59
+17. Promisifying the Geolocation API - 13:26
+18. CHALLENGE #2 - 15:53
+19. Consuming Promises with Async/Await - 15:06
+20. Error Handling With try...catch - 10:22
+21. Returning Values from Async Functions - 14:39
+22. Running Promises in Parallel - 10:56
+23. Other Promise Combinators: race, allSettled and any - 13:19
+24. CHALLENGE #3 - 17:30

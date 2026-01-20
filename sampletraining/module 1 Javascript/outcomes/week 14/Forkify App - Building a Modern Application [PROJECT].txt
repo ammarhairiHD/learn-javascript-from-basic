@@ -1,0 +1,33 @@
+Forkify App: Building a Modern Application [PROJECT]
+27 lectures • 8hr 23min
+
+PART A
+1. Section Intro - 00:56
+2. Section Roadmap - 00:27
+3. Project Overview and Planning (I) - 14:21
+4. Latest Code Updates (IMPORTANT!) - 00:55
+5. Loading a Recipe from API - 24:11
+6. Rendering the Recipe - 22:23
+7. Listening For load and hashchange Events - 11:02
+8. The MVC Architecture - 16:32
+9. Refactoring for MVC - 38:53
+10. Helpers and Configuration Files - 21:23
+11. Event Handlers in MVC: Publisher-Subscriber Pattern - 15:08
+12. Implementing Error and Success Messages - 11:34
+13. Implementing Search Results - Part 1 - 25:46
+14. Implementing Search Results - Part 2 - 28:15
+15. Implementing Pagination - Part 1 - 12:18
+16. Implementing Pagination - Part 2 - 37:05
+
+PART B
+17. Project Planning II - 03:13
+18. Updating Recipe Servings - 26:40
+19. Developing a DOM Updating Algorithm - 34:22
+20. Implementing Bookmarks - Part 1 - 25:59
+21. Implementing Bookmarks - Part 2 - 18:31
+22. Storing Bookmarks With localStorage - 18:22
+23. Project Planning III - 02:08
+24. Uploading a New Recipe - Part 1 - 17:43
+25. Uploading a New Recipe - Part 2 - 40:37
+26. Uploading a New Recipe - Part 3 - 19:58
+27. Wrapping Up: Final Considerations - 14:45

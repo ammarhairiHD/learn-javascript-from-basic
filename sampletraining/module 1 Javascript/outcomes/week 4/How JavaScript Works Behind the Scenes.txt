@@ -1,0 +1,21 @@
+How JavaScript Works Behind the Scenes
+15 lectures • 3hr 26min
+
+PART A
+1. Section Intro - 01:31
+2. Section Roadmap - 00:30
+3. An High-Level Overview of JavaScript - 12:11
+4. The JavaScript Engine and Runtime - 13:47
+5. Execution Contexts and The Call Stack - 17:45
+6. Scope and The Scope Chain - 25:37
+7. Scoping in Practice - 21:13
+
+PART B
+8. Variable Environment: Hoisting and The TDZ - 11:00
+9. Hoisting and TDZ in Practice - 14:42
+10. The this Keyword - 06:30
+11. The this Keyword in Practice - 13:11
+12. Regular Functions vs. Arrow Functions - 18:04
+13. Memory Management: Primitives vs. Objects - 13:51
+14. Object References in Practice (Shallow vs. Deep Copies) - 21:09
+15. Memory Management: Garbage Collection - 15:11

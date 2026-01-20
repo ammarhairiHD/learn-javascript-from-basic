@@ -1,0 +1,29 @@
+Advanced DOM and Events [PROJECT]
+23 lectures • 5hr 23min
+
+PART A
+1. Section Intro - 01:04
+2. Section Roadmap - 00:22
+3. PROJECT: "Bankist" Website - 08:49
+4. How the DOM Really Works - 10:36
+5. Selecting, Creating, and Deleting Elements - 20:28
+6. Styles, Attributes and Classes - 21:43
+7. Implementing Smooth Scrolling - 15:56
+8. Types of Events and Event Handlers - 10:33
+9. Event Propagation: Bubbling and Capturing - 05:03
+10. Event Propagation in Practice - 17:46
+11. Event Delegation: Implementing Page Navigation - 18:48
+12. DOM Traversing - 14:35
+
+PART B
+13. Building a Tabbed Component - 24:08
+14. Passing Arguments to Event Handlers - 18:43
+15. Implementing a Sticky Navigation: The Scroll Event - 07:55
+16. A Better Way: The Intersection Observer API - 24:00
+17. Revealing Elements on Scroll - 12:39
+18. Fixing a Small Scrolling Bug - 05:09
+19. Lazy Loading Images - 18:30
+20. Building a Slider Component: Part 1 - 23:16
+21. Building a Slider Component: Part 2 - 19:35
+22. Lifecycle DOM Events - 09:26
+23. Efficient Script Loading: defer and async - 13:30

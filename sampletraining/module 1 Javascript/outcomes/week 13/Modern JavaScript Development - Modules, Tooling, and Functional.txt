@@ -1,0 +1,22 @@
+...existing code...
+16 lectures • 3hr 50min
+
+PART A
+1. Section Intro - 00:47
+2. Section Roadmap - 00:22
+3. An Overview of Modern JavaScript Development - 06:38
+4. An Overview of Modules in JavaScript - 15:01
+5. Exporting and Importing in ES6 Modules - 22:38
+6. Top-Level await (ES2022) - 14:44
+7. The Module Pattern - 10:19
+8. CommonJS Modules - 04:24
+9. A Brief Introduction to the Command Line - 12:27
+10. Introduction to NPM - 18:40
+11. Bundling With Parcel and NPM Scripts - 21:39
+12. Configuring Babel and Polyfilling - 18:02
+
+PART B
+13. Review: Writing Clean and Modern JavaScript - 10:26
+14. Let's Fix Some Bad Code: Part 1 - 23:20
+15. Declarative and Functional JavaScript Principles - 12:25
+16. Let's Fix Some Bad Code: Part 2 - 38:09

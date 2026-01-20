@@ -1,0 +1,38 @@
+Working With Arrays [PROJECT]
+32 lectures • 7hr 9min
+
+PART A
+1. Section Intro - 00:53
+2. Section Roadmap - 00:29
+3. Simple Array Methods - 16:37
+4. The New at Method - 06:04
+5. Looping Arrays: forEach - 13:46
+6. forEach With Maps and Sets - 05:32
+7. PROJECT: "Bankist" App - 09:48
+8. Creating DOM Elements - 18:44
+9. CHALLENGE #1 - 08:31
+10. Data Transformations: map, filter, reduce - 04:40
+11. The map Method - 15:40
+12. Computing Usernames - 12:14
+13. The filter Method - 06:19
+14. The reduce Method - 20:57
+15. CHALLENGE #2 - 09:56
+16. The Magic of Chaining Methods - 19:39
+
+PART B
+17. CHALLENGE #3 - 03:57
+18. The find Method - 06:47
+19. Implementing Login - 24:18
+20. Implementing Transfers - 20:54
+21. The findIndex Method - 12:34
+22. The New findLast and findLastIndex Methods - 08:20
+23. some and every - 15:11
+24. flat and flatMap - 09:32
+25. CHALLENGE #4 - 24:04
+26. Sorting Arrays - 21:55
+27. Array Grouping - 13:28
+28. More Ways of Creating and Filling Arrays - 20:33
+29. Non-Destructive Alternatives: toReversed, toSorted, toSpliced, with - 06:01
+30. Summary: Which Array Method to Use? - 10:48
+31. Array Methods Practice - 32:21
+32. CHALLENGE #5 - 28:31

@@ -1,0 +1,21 @@
+Numbers, Dates, Intl and Timers [PROJECT]
+15 lectures • 3hr 30min
+
+PART A
+1. Section Intro - 00:50
+2. Section Roadmap - 00:22
+3. Converting and Checking Numbers - 16:46
+4. Math and Rounding - 22:47
+5. The Remainder Operator - 10:56
+6. Numeric Separators - 06:57
+7. Working with BigInt - 11:18
+
+PART B
+8. Creating Dates - 12:55
+9. Adding Dates to "Bankist" App - 22:21
+10. Fixing a Sorting Bug - 10:53
+11. Operations With Dates - 15:27
+12. Internationalizing Dates (Intl) - 17:18
+13. Internationalizing Numbers (Intl) - 19:06
+14. Timers: setTimeout and setInterval - 13:53
+15. Implementing a Countdown Timer - 28:31

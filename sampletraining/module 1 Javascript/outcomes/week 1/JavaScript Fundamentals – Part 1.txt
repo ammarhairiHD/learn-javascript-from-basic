@@ -1,0 +1,38 @@
+JavaScript Fundamentals – Part 1
+27 lectures • 4hr 31min
+
+PART A
+1. Section Intro - 00:53
+2. Hello World! - 05:57
+3. A Brief Introduction to JavaScript - 11:18
+4. Linking a JavaScript File - 15:55
+5. Values and Variables - 16:05
+6. Practice Assignments - 00:23
+7. Data Types - 19:19
+8. let, const and var - 09:58
+9. Basic Operators - 19:31
+10. Operator Precedence - 11:19
+11. A Note About Challenges - 00:29
+12. CHALLENGE #1 - 1 question
+13. CHALLENGE #1: Video Solution - 07:20
+14. Strings and Template Literals - 10:57
+15. Taking Decisions: if / else Statements - 12:50
+16. CHALLENGE #2 - 1 question
+17. CHALLENGE #2: Video Solution - 05:20
+
+PART B
+18. Type Conversion and Coercion - 16:40
+19. Truthy and Falsy Values - 10:03
+20. Equality Operators: == vs. === - 15:41
+21. Boolean Logic - 08:30
+22. Logical Operators - 10:37
+23. CHALLENGE #3 - 1 question
+24. CHALLENGE #3: Video Solution - 11:42
+25. The switch Statement - 13:10
+26. Statements and Expressions - 06:08
+27. The Conditional (Ternary) Operator - 10:02
+28. CHALLENGE #4 - 1 question
+29. CHALLENGE #4: Video Solution - 05:57
+30. JavaScript Releases: ES5, ES6+ and ESNext - 14:19
+31. Section Summary PDF - 00:11
+32. Test Your Fundamental Knowledge 1! Ready to Move On? - 12 questions

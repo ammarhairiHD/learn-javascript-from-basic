@@ -1,0 +1,20 @@
+A Closer Look at Functions
+14 lectures • 2hr 40min
+
+PART A
+1. Section Intro - 00:48
+2. Section Roadmap - 00:22
+3. Default Parameters - 09:17
+4. How Passing Arguments Works: Value vs. Reference - 13:36
+5. First-Class and Higher-Order Functions - 05:24
+6. Functions Accepting Callback Functions - 15:20
+7. Functions Returning Functions - 06:36
+8. The call and apply Methods - 16:51
+9. The bind Method - 21:33
+10. CHALLENGE #1 - 18:47
+
+PART B
+11. Immediately Invoked Function Expressions (IIFE) - 07:52
+12. Closures - 22:21
+13. More Closure Examples - 15:30
+14. CHALLENGE #2 - 05:25

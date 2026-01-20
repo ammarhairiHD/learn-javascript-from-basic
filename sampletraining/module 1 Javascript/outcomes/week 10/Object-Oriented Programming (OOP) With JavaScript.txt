@@ -1,0 +1,29 @@
+Object-Oriented Programming (OOP) With JavaScript
+23 lectures • 4hr 11min
+
+PART A
+1. Section Intro - 01:06
+2. Section Roadmap - 00:22
+3. What is Object-Oriented Programming? - 20:55
+4. OOP in JavaScript - 10:08
+5. Constructor Functions and the new Operator - 14:19
+6. Prototypes - 14:36
+7. Prototypal Inheritance and The Prototype Chain - 10:58
+8. Prototypal Inheritance on Built-In Objects - 14:46
+9. CHALLENGE #1 - 07:27
+10. ES6 Classes - 12:57
+11. Setters and Getters - 13:15
+12. Static Methods - 06:24
+13. Object.create - 10:56
+
+PART B
+14. CHALLENGE #2 - 06:00
+15. Inheritance Between "Classes": Constructor Functions - 21:03
+16. CHALLENGE #3 - 10:37
+17. Inheritance Between "Classes": ES6 Classes - 10:46
+18. Inheritance Between "Classes": Object.create - 08:53
+19. Another Class Example - 10:44
+20. Encapsulation: Private Class Fields and Methods - 20:49
+21. Chaining Methods - 07:24
+22. ES6 Classes Summary - 07:11
+23. CHALLENGE #4 - 08:54
