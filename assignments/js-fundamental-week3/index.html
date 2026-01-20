@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Ammar Kacak</h1>
+    <script>
+      //================ Part 1 ===========================
+      const books = ["BOOK OF DEATH", "BOOK OF ALIVE"];
+      const [firstBook, secondBook] = books;
+      const [, , thirdBook] = books;
+
+      const ratings = [
+        ["rating", 4.19],
+        ["ratingsCount", 144584],
+      ];
+      const [rating, ratingsCount] = ratings;
+
+      console.log(ratings);
+
+      const ratingStars = [63405, 1808, /*(threeStarRatings = 0)*/ 0];
+      const [fiveStarRatings, oneStarRatings, threeStarRatings] = ratingStars;
+
+      console.log(ratingStars);
+
+      //================ Part 2 ===========================
+
+      const booksNew = [
+        {
+          title: "title is none 1",
+          author: "author is nothing 1",
+          isbn: "ISBN is nothing 1",
+          keywords: "keywords1",
+          thirdParty: {
+            goodreads: {
+              rating: 4.41,
+              ratingsCount: 1733,
+              reviewsCount: 63,
+              fiveStarRatingCount: 976,
+              oneStarRatingCount: 13,
+            },
+          },
+        },
+        {
+          title: "title is no one 2",
+          author: "author is noone 2 ",
+          isbn: "ISBN is no one 2",
+          keywords: "keywords2 2",
+          thirdParty: {
+            goodreads: {
+              rating: 4.41,
+              ratingsCount: 1733,
+              reviewsCount: 63,
+              fiveStarRatingCount: 976,
+              oneStarRatingCount: 13,
+            },
+          },
+        },
+        {
+          title: "title is none 3",
+          author: "author is nothing 3",
+          isbn: "ISBN is nothing 3",
+          keywords: "keywords3 3",
+          thirdParty: {
+            goodreads: {
+              rating: 4.41,
+              ratingsCount: 1733,
+              reviewsCount: 63,
+              fiveStarRatingCount: 976,
+              oneStarRatingCount: 13,
+            },
+          },
+        },
+        {
+          title: "title is no one 4 ",
+          author: "author is noone 4",
+          isbn: "ISBN is no one 4",
+          keywords: "keywords2 4",
+          thirdParty: {
+            goodreads: {
+              rating: 4.41,
+              ratingsCount: 1733,
+              reviewsCount: 63,
+              fiveStarRatingCount: 976,
+              oneStarRatingCount: 13,
+            },
+          },
+        },
+        {
+          title: "title is none 5",
+          author: "author is nothing ",
+          isbn: "ISBN is nothing 5",
+          keywords: "keywords 5",
+          thirdParty: {
+            goodreads: {
+              rating: 4.41,
+              ratingsCount: 1733,
+              reviewsCount: 63,
+              fiveStarRatingCount: 976,
+              oneStarRatingCount: 13,
+            },
+          },
+        },
+        {
+          title: "title is no one 6 ",
+          author: "author is noone 6",
+          isbn: "ISBN is no one 6",
+          keywords: "keywords2 6",
+          thirdParty: {
+            goodreads: {
+              rating: 4.41,
+              ratingsCount: 1733,
+              reviewsCount: 63,
+              fiveStarRatingCount: 976,
+              oneStarRatingCount: 13,
+            },
+          },
+        },
+        {
+          title: "title is none 7",
+          author: "author is nothing 7",
+          isbn: "ISBN is nothing 7",
+          keywords: "keywords1 7",
+          thirdParty: {
+            goodreads: {
+              rating: 4.41,
+              ratingsCount: 1733,
+              reviewsCount: 63,
+              fiveStarRatingCount: 976,
+              oneStarRatingCount: 13,
+            },
+          },
+        },
+      ];
+
+      const { title = "something" } = booksNew[0];
+      console.log(title);
+      // const title = booksNew[0]?.title;
+      // console.log(title);
+
+      // const { keywords: tags } = booksNew[0];
+      // console.log(tags);
+      const tags = booksNew[0].keywords;
+      console.log(tags);
+
+      const { programmingLanguage = "unknown" } = booksNew[0];
+      console.log(programmingLanguage);
+
+      let bookTitle = "unknown";
+      let bookAuthor = "unknown";
+      // const [data, useData] = useState("unknown")
+
+      ({ title: bookTitle, author: bookAuthor } = booksNew[0]);
+      // console.log(booksNew[0]);
+
+      const {
+        thirdParty: {
+          goodreads: { rating: bookRating },
+        },
+      } = booksNew[0];
+
+      console.log(bookRating);
+
+      function printBookInfo({ title, author, year = "year unkown" }) {
+        console.log(`${author} by ${author}, ${year}`);
+      }
+
+      printBookInfo(booksNew[1]);
+
+      // export default function ammar({x, y, z = 4}: interface) {
+      // }
+
+      //copilot is the best
+    </script>
+  </body>
+</html>

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScript Fundamentals - Part 2</title>
+  </head>
+  <body>
+    <h1>Ammar Kacak</h1>
+
+    <script>
+      function describeCountry(country, population, capiatalCity) {
+        return `${country} has ${population} people and its capital city is ${capiatalCity}`;
+      }
+
+      const Finland = describeCountry("Finland", 6000000, "Helsinki");
+      console.log(Finland);
+      const NewZealand = describeCountry("New Zealand", 5400000, "Wellington");
+      console.log(NewZealand);
+      const Turkey = describeCountry("Turkey", 8500000, "Ankara");
+      console.log(Turkey);
+
+      function percentageOfWorld1(population) {
+        const worldPopulation = 7900000000;
+        console.log("First Function");
+
+        return (population / worldPopulation) * 100;
+      }
+
+      const FinlandPop = percentageOfWorld1(6000000);
+      const NewZealandPop = percentageOfWorld1(5400000);
+      const TurkeyPop = percentageOfWorld1(8500000);
+
+      console.log(FinlandPop, NewZealandPop, TurkeyPop);
+
+      const percentageOfWorld2 = function (population) {
+        const worldPopulation = 7900000000;
+        console.log("Second Function");
+
+        return (population / worldPopulation) * 100;
+      };
+
+      const FinlandPop2 = percentageOfWorld2(6000000);
+      const NewZealandPop2 = percentageOfWorld2(5400000);
+      const TurkeyPop2 = percentageOfWorld2(8500000);
+
+      console.log(FinlandPop2, NewZealandPop2, TurkeyPop2);
+
+      const percentageOfWorld3 = (population) => {
+        const worldPopulation = 7900000000;
+        console.log("Third Function");
+
+        return (population / worldPopulation) * 100;
+      };
+
+      const FinlandPop3 = percentageOfWorld3(6000000);
+      const NewZealandPop3 = percentageOfWorld3(5400000);
+      const TurkeyPop3 = percentageOfWorld3(8500000);
+
+      console.log(FinlandPop3, NewZealandPop3, TurkeyPop3);
+
+      const describePopulation = (country, population) => {
+        const percentage = percentageOfWorld1(population);
+        return `${country} has ${population} people, which is about ${percentage}% of the world`;
+      };
+
+      const FinlandPopulation = describeCountry("Finland", 6000000);
+      const NewZealandPopulation = describePopulation("New Zealand", 5400000);
+      const TurkeyPopulation = describePopulation("Turkey", 8500000);
+
+      console.log(FinlandPopulation);
+      console.log(NewZealandPopulation);
+      console.log(TurkeyPopulation);
+
+      //====================================================   ARRAY   =====================================
+
+      // Finland, New Zealand, Turkey, Russia
+      const populations = [6000000, 5400000, 8500000, 146000000];
+
+      if (populations.length === 4) {
+        console.log(true);
+      } else {
+        console.log(false);
+      }
+
+      const percentages = [
+        percentageOfWorld1(populations[0]),
+        percentageOfWorld1(populations[1]),
+        percentageOfWorld1(populations[2]),
+        percentageOfWorld1(populations[3]),
+      ];
+
+      console.log(percentages);
+
+      //Neighbour
+      const neighbour = [
+        "Greece",
+        "Bulgaria",
+        "Azerbaijan",
+        "Georgia",
+        "Utopia",
+      ];
+      console.log(neighbour);
+
+      const removeUtopia = neighbour.pop();
+      console.log(removeUtopia);
+
+      if (!neighbour.includes("Germany")) {
+        console.log("Probably not a central european country :D");
+      }
+
+      neighbour[neighbour.indexOf("Azerbajian")] = "Iran;";
+      console.log(neighbour);
+
+      // ========================= Object ==========================================
+
+      const myCountry = {
+        country: "Ammarsia",
+        capital: "Kuala Ammar",
+        language: "Engmar",
+        population: 1,
+        neighbours: [
+          "Adam nese",
+          "The land of Afnan",
+          "United State of Harris",
+        ],
+      };
+
+      console.log(
+        `${myCountry.country} has ${myCountry.population} million ${myCountry.language}-speaking people, ${myCountry.neighbours.length} neighbouring countries and a capital called ${myCountry.capital}.`
+      );
+
+      myCountry.population += 2000000;
+      console.log(myCountry.population);
+
+      myCountry["population"] -= 2000000;
+      console.log(myCountry.population);
+
+      myCountry.describe = function () {
+        return console.log(`${this.country} is the strongest`);
+      };
+
+      myCountry.checkIsland = function () {
+        return this.neighbours.length === 0 ? true : false;
+      };
+
+      console.log(myCountry);
+
+      myCountry.describe();
+      myCountry.checkIsland();
+
+      console.log(myCountry);
+
+      for (let voter = 1; voter <= 50; voter++) {
+        console.log(`Voter number ${voter} is currently voting`);
+      }
+
+      //=======Looping, Breaking and Continuing
+      const population = [6000000, 5400000, 8500000, 146000000];
+      const percentages2 = [];
+
+      for (let i = 0; i < population.length; i++) {
+        const perc = percentageOfWorld1(populations[i]);
+        percentages2.push(perc);
+      }
+
+      console.log(percentages2);
+
+      // Looping Backwards and Loops in Loops
+      const listOfNeighbour = [
+        ["Canada", "Mexico"],
+        ["Spain"],
+        ["Norway", "Sweden", "Russia"],
+      ];
+
+      for (let i = 0; i < listOfNeighbour.length; i++) {
+        for (let j = 0; j < listOfNeighbour[i].length; j++) {
+          console.log(`Neighbour: ${listOfNeighbour[i][j]}`);
+        }
+      }
+
+      const percentages3 = [];
+
+        let i = 0;
+        while (i < populations.length) {
+        const perc = percentageOfWorld1(populations[i]);
+        percentages3.push(perc);
+        i++;
+        }
+
+        console.log(percentages3);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>DOM Bootcamp</title>
+  </head>
+  <body>
+    <h1 id="title">Hello DOM</h1>
+    <button id="btn">Click me</button>
+
+    <div>
+      <button onclick="plus()">+</button>
+      <p id="number-display">0</p>
+      <button onClick="minus()">-</button>
+    </div>
+
+    <script>
+      const title = document.getElementById("title");
+      const btn = document.getElementById("btn");
+
+      btn.addEventListener("click", () => {
+        title.textContent = "You clicked";
+        title.style.color = "red";
+        title.classList.add("big");
+        btn.disabled = true;
+      });
+
+      const counter = document.getElementById("number-display");
+      let counterValues = 0;
+
+      counter.textContent = counterValues;
+
+      console.log(counterValues);
+
+      function plus() {
+        counterValues += 1;
+        console.log(counterValues);
+        counter.textContent = counterValues;
+      }
+
+      function minus() {
+        counterValues -= 1;
+        console.log(counterValues);
+        counter.textContent = counterValues;
+      }
+    </script>
+  </body>
+</html>

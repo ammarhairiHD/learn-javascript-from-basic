@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScript Fundamentals - Part 1</title>
+  </head>
+  <body>
+    <p>Ammar Hensem</p>
+    <script>
+      const country = "New Zealand";
+      const continent = "Zealandia";
+      let population = 5400000;
+
+      let isIsland = false;
+      let language;
+
+      language = "maori";
+
+      console.log(country);
+      console.log(continent);
+      console.log(population);
+      console.log(language);
+      console.log(typeof isIsland);
+      console.log(typeof population);
+      console.log(typeof country);
+      console.log(typeof language);
+
+      // ==================== Basic Operators
+
+      const half = population / 2;
+      console.log(half);
+
+      population++;
+
+      const finland = 6000000;
+
+      if (population > finland) {
+        console.log("haah");
+      }
+
+      const average = 33000000;
+
+      if (population > average) {
+        console.log(`${country} population is ${population} below average`);
+      } else {
+        console.log(`${country} population is ${population} more than average`);
+      }
+
+      const description =
+        country +
+        "is in" +
+        continent +
+        ", and it's" +
+        population +
+        "speak" +
+        language;
+
+      const descriptionLiteralSyntax = `${country} is in ${continent}, and it's ${population} speak ${language}`;
+
+      console.log("9" - "5"); // -> 4
+      console.log("19" - "13" + "17"); // -> '617'
+      console.log("19" - "13" + 17); // -> 23
+      console.log("123" < 57); // -> false
+      console.log(5 + 6 + "4" + 9 - 4 - 2); // -> 1143
+
+      // const numNeighbours = prompt(
+      //   "How many neighbour countries does your contry have?"
+      // );
+      // const x = parseInt(numNeighbours);
+
+      // if (x === 1) {
+      //   console.log("Only 1 border");
+      // } else if (x > 1) {
+      //   console.log("More Than 1 Border");
+      // } else {
+      //   console.log("No borders");
+      // }
+
+      // Let's say Sarah is looking for a new country to live in. She wants to
+      // live in a country that speaks English, has less than 50 million
+      // people and is not an island.
+
+      if (language === "english" && population < 50000000 && !isIsland) {
+        console.log("You should live in New Zealand ");
+      } else {
+        console.log("You should not live in New Zealand ");
+      }
+
+      language = "mandarin";
+
+      switch (language) {
+        case "chinese":
+        case "mandarin":
+          console.log("MOST number of native speakers!");
+          break;
+        case "spanish":
+          console.log("2nd place in number of native speakers");
+          break;
+        case "english":
+          console.log("3rd place");
+          break;
+        case "hindi":
+          console.log("Number 4");
+          break;
+        case "arab":
+          console.log("5th most spoken language");
+          break;
+        default:
+          console.log("Great language too :D");
+      }
+
+      const ternaryPopulation =
+        population > average
+          ? console.log(`${country} population is above average`)
+          : console.log(`${country} population is below average`);
+
+      // {population > average && <div>}
+      //   {population < average && <div>}
+    </script>
+  </body>
+</html>
